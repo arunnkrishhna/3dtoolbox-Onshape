@@ -2,8 +2,7 @@
 
 ## Model Preview
 <!-- Drag and drop your 3D toolbox image on the line below -->
-[Uploading Pasted 27-12-2026 at 01.39.15.tiff…]()
-
+<img width="1206" height="2622" alt="image" src="https://github.com/user-attachments/assets/a50247b4-6d12-4c2f-9388-b094d29398f6" />
 
 ---
 
